@@ -1,0 +1,1 @@
+Publish free: create a public GitHub repository named theinioluwadokun.github.io, upload index.html, assets folder and .nojekyll at repository root, then Settings > Pages > Deploy from a branch > main / root. Review public assets and CV-reported claims before publishing. No backend or paid services required. Contact uses mailto.
